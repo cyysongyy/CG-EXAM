@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>辰光英雄傳｜學習闖關總入口</title>
+<style>
+  :root { --g:#1e7e34; --g2:#28a745; --bg:#f4f7f6; --ink:#222; --mut:#666; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font-family:"Microsoft JhengHei","PingFang TC",sans-serif; line-height:1.6; }
+  .wrap { max-width:880px; margin:0 auto; padding:20px 16px 48px; }
+  header { text-align:center; padding:28px 12px 18px; background:linear-gradient(135deg,#1e7e34,#4cc16c); color:#fff; border-radius:22px; box-shadow:0 8px 22px rgba(0,0,0,.08); }
+  header .rocket { font-size:3rem; line-height:1; }
+  header h1 { margin:8px 0 4px; font-size:1.9rem; letter-spacing:2px; }
+  header p { margin:0; opacity:.92; }
+  .cards { display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-top:20px; }
+  @media (max-width:640px) { .cards { grid-template-columns:1fr; } }
+  .card { background:#fff; border-radius:20px; box-shadow:0 8px 22px rgba(0,0,0,.06); padding:22px; display:flex; flex-direction:column; gap:12px; }
+  .card h2 { margin:0; font-size:1.5rem; color:var(--g); }
+  .card .ico { font-size:2.6rem; line-height:1; }
+  .card p { margin:0; color:var(--mut); font-size:.98rem; }
+  a.go { display:block; text-align:center; text-decoration:none; background:var(--g2); color:#fff; font-weight:700; font-size:1.2rem; padding:14px 16px; border-radius:999px; }
+  a.go:hover, a.go:focus { background:var(--g); }
+  .sub { display:flex; flex-wrap:wrap; gap:8px; }
+  a.pill { text-decoration:none; border:2px solid var(--g2); color:var(--g); padding:6px 14px; border-radius:999px; font-size:.95rem; background:#fff; }
+  a.pill:hover { background:#eaf7ee; }
+  .box { background:#fff; border-radius:20px; box-shadow:0 8px 22px rgba(0,0,0,.06); padding:18px 22px; margin-top:16px; }
+  .box h3 { margin:0 0 6px; color:var(--g); font-size:1.1rem; }
+  .box ul { margin:0; padding-left:1.3em; color:var(--mut); } .box li { margin-bottom:4px; }
+  details summary { cursor:pointer; color:var(--g); font-weight:700; }
+  details .grid { display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-top:12px; }
+  @media (max-width:640px) { details .grid { grid-template-columns:1fr; } }
+  details b { display:block; margin-bottom:6px; }
+  .qr { display:flex; align-items:center; gap:16px; flex-wrap:wrap; }
+  #qrbox { background:#fff; padding:8px; border:2px solid #cfe3d5; border-radius:14px; min-width:140px; min-height:140px; display:flex; align-items:center; justify-content:center; }
+  #qrbox svg, #qrbox img, #qrbox canvas { display:block; }
+  footer { text-align:center; color:#888; font-size:.85rem; margin-top:22px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="rocket">🚀</div>
+    <h1>辰光英雄傳</h1>
+    <p>北港辰光國小　學習闖關總入口</p>
+  </header>
+
+  <div class="cards">
+    <div class="card">
+      <div class="ico">➕➖✖️➗</div>
+      <h2>數學英雄傳</h2>
+      <p>一至六年級數學闖關，有挑戰題、錯題本，成績會傳給老師。</p>
+      <a class="go" href="https://cyysongyy.github.io/math-hero/">進入數學英雄傳</a>
+      <div class="sub"><a class="pill" href="https://cyysongyy.github.io/math-hero/student-guide.html">📖 學生／家長說明</a></div>
+    </div>
+    <div class="card">
+      <div class="ico">📖✏️📝</div>
+      <h2>國語英雄傳</h2>
+      <p>一至六年級生字語詞闖關，低年級有注音，另有課文大意與課文深究。</p>
+      <a class="go" href="https://cyysongyy.github.io/chinese-hero/">進入國語英雄傳</a>
+      <div class="sub"><a class="pill" href="https://cyysongyy.github.io/chinese-hero/student-guide.html">📖 學生／家長說明</a></div>
+    </div>
+  </div>
+
+  <div class="box">
+    <h3>怎麼開始？</h3>
+    <ul>
+      <li>點上面的科目，選自己的班級，再點自己的座號和姓名，不需要帳號密碼。</li>
+      <li>系統會依班級自動選好年級，依日期自動選好上學期或下學期。</li>
+      <li>兩個科目各自記錄成績與錯題本，換電腦、平板或手機，用同樣的班級和座號登入就看得到。</li>
+    </ul>
+  </div>
+
+  <div class="box">
+    <details>
+      <summary>👩‍🏫 老師／校長入口</summary>
+      <div class="grid">
+        <div><b>數學英雄傳</b><div class="sub">
+          <a class="pill" href="https://cyysongyy.github.io/math-hero/teacher.html">班級後台</a>
+          <a class="pill" href="https://cyysongyy.github.io/math-hero/math-hero-principal.html">校長後台</a>
+          <a class="pill" href="https://cyysongyy.github.io/math-hero/guide.html">老師說明</a></div></div>
+        <div><b>國語英雄傳</b><div class="sub">
+          <a class="pill" href="https://cyysongyy.github.io/chinese-hero/teacher.html">班級後台</a>
+          <a class="pill" href="https://cyysongyy.github.io/chinese-hero/principal.html">校長後台</a></div></div>
+      </div>
+    </details>
+  </div>
+
+  <div class="box qr">
+    <div id="qrbox" aria-label="本頁 QR Code"></div>
+    <div><h3>📱 掃描進入本頁</h3><p style="margin:0;color:#666">手機掃描就能打開這個總入口，再選科目。</p><p id="url" style="margin:6px 0 0;color:#999;font-size:.8rem;word-break:break-all"></p></div>
+  </div>
+
+  <footer>題目由 AI 協助編寫、本校整理，僅供校內練習之用</footer>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script>
+(function () {
+  var u = location.href.split('#')[0].split('?')[0];
+  document.getElementById('url').textContent = u;
+  try {
+    if (/^https?:/.test(u) && window.QRCode) new QRCode(document.getElementById('qrbox'), { text: u, width: 140, height: 140 });
+    else document.getElementById('qrbox').parentNode.style.display = 'none';
+  } catch (e) { document.getElementById('qrbox').parentNode.style.display = 'none'; }
+})();
+</script>
+</body>
+</html>
